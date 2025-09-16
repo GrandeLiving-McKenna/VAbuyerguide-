@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Veterans: Use Your VA Entitlement to Buy a Home</title>
+  <meta name="description" content="Free VA Buyer Guide + invite to a Buyer Breakthrough Call. Casa Grande, AZ and nearby communities." />
+  <style>
+    :root{
+      --bg:#f7f7f8; --card:#ffffff; --ink:#0f172a; --muted:#475569; --brand:#0f766e; --brand-ink:#0b4f49; --ring:#14b8a6; --line:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    a{color:var(--brand)} a:hover{color:var(--brand-ink)}
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    .header{display:flex;align-items:center;justify-content:space-between;padding-block:12px}
+    .logo{height:40px;width:110px;background:#e2e8f0;border-radius:8px}
+    .hero{display:grid;gap:32px;grid-template-columns:1fr;align-items:center;padding-block:28px}
+    .kicker{letter-spacing:.08em;text-transform:uppercase;color:var(--brand-ink);font-weight:700;font-size:.8rem}
+    h1{margin:8px 0 0;font-size:clamp(28px,4vw,44px);line-height:1.1}
+    .lead{color:var(--muted);font-size:1.05rem;margin-top:10px}
+    .bullets{margin-top:16px;display:grid;gap:10px}
+    .bullets li{list-style:none;display:flex;gap:10px;align-items:flex-start}
+    .dot{height:10px;width:10px;border-radius:50%;background:var(--brand);margin-top:8px;flex:0 0 auto}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 20px rgba(2,8,20,.04);padding:20px}
+    .card h2{margin:0 0 6px}
+    .sub{color:var(--muted);margin:0 0 12px}
+    form{display:grid;gap:12px}
+    label{font-weight:600;font-size:.9rem}
+    input,select,button,textarea{font:inherit}
+    input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;outline:none;background:#fff}
+    input:focus,select:focus,textarea:focus{border-color:var(--ring);box-shadow:0 0 0 3px rgba(20,184,166,.2)}
+    .hint{font-size:.8rem;color:var(--muted)}
+    .btn{background:var(--brand);color:#fff;border:none;padding:12px 16px;border-radius:12px;font-weight:700;cursor:pointer}
+    .btn:hover{background:var(--brand-ink)}
+    .muted{color:var(--muted);font-size:.85rem}
+    .grid{display:grid;gap:18px}
+    .grid-2{grid-template-columns:1fr}
+    .feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+    .feature h4{margin:0 0 6px}
+    .about{display:grid;gap:24px;grid-template-columns:1fr}
+    .photo{background:#e2e8f0;border-radius:16px;height:220px}
+    details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+    summary{font-weight:700;cursor:pointer}
+    .cta{background:var(--brand);color:#fff;padding:28px;border-radius:16px;display:grid;gap:14px;align-items:center}
+    .cta .row{display:grid;gap:12px;grid-template-columns:1fr}
+    .cta input{border:0}
+    footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:.9rem}
+    /* Responsive */
+    @media (min-width: 860px){
+      .hero{grid-template-columns:1.25fr .9fr}
+      .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .about{grid-template-columns:1fr 1.1fr}
+      .cta .row{grid-template-columns:1fr auto}
+    }
+  </style>
+</head>
+<body>
+  <header class="container header" aria-label="Header">
+    <div style="display:flex;gap:12px;align-items:center">
+      <div class="logo" role="img" aria-label="Logo placeholder"></div>
+      <div style="line-height:1.2">
+        <strong>Crystal McKenna, REALTOR®</strong><br />
+        <span class="muted">Long Realty Partners • Casa Grande, AZ</span><br />
+        <span class="muted">Your Realtor for Every Milestone</span>
+      </div>
+    </div>
+    <div class="muted" aria-label="Contact">
+      <div>Questions? Call/Text</div>
+      <div style="font-weight:700;font-size:1.1rem">(520) 371‑0024</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Opt-in -->
+    <section class="container hero" aria-labelledby="hero-title">
+      <div>
+        <p class="kicker">Veteran Homebuyers</p>
+        <h1 id="hero-title">Use Your VA Entitlement to Buy a Home</h1>
+        <p class="lead">The market is opening doors for qualified buyers. With the right strategy—and the benefits you earned—you can move sooner than you think.</p>
+        <ul class="bullets" role="list">
+          <li><span class="dot" aria-hidden="true"></span> No down payment requirement with VA financing</li>
+          <li><span class="dot" aria-hidden="true"></span> Many sellers are offering credits toward closing costs</li>
+          <li><span class="dot" aria-hidden="true"></span> Clear, step‑by‑step process—no lender jargon here</li>
+        </ul>
+      </div>
+      <aside class="card" aria-labelledby="optin-title">
+        <h2 id="optin-title">Get the Free VA Buyer Guide</h2>
+        <p class="sub">“Using Your VA Entitlement to Buy a Home” + invite to a Buyer Breakthrough Call.</p>
+        <form id="leadForm" method="post" action="#" novalidate>
+          <!-- Replace action with your endpoint (GHL form action, Google Form POST, or serverless function). -->
+
+          <!-- Honeypot to reduce spam -->
+          <div style="position:absolute;left:-5000px" aria-hidden="true">
+            <label>Do not fill this out if you are human: <input name="_hp" tabindex="-1" autocomplete="off"></label>
+          </div>
+
+          <div class="grid grid-2">
+            <div>
+              <label for="first">First name</label>
+              <input id="first" name="first_name" required autocomplete="given-name" />
+            </div>
+            <div>
+              <label for="last">Last name</label>
+              <input id="last" name="last_name" required autocomplete="family-name" />
+            </div>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" required autocomplete="email" />
+          </div>
+          <div>
+            <label for="phone">Phone <span class="hint">(optional)</span></label>
+            <input id="phone" type="tel" name="phone" autocomplete="tel" />
+          </div>
+          <div>
+            <label for="timeline">When are you hoping to buy?</label>
+            <select id="timeline" name="timeline">
+              <option value="0-3">0–3 months</option>
+              <option value="3-6">3–6 months</option>
+              <option value="6-12">6–12 months</option>
+              <option value="exploring">Just exploring</option>
+            </select>
+          </div>
+          <div>
+            <label class="muted" style="font-weight:400">
+              <input type="checkbox" id="lender_info" name="lender_info" value="yes" /> Also send info for VA‑friendly lenders. I am not the lender; I connect you with trusted pros as needed.
+            </label>
+          </div>
+
+          <!-- reCAPTCHA placeholder (optional) -->
+          <div id="recaptcha-placeholder" class="muted">Optional: add reCAPTCHA here.</div>
+
+          <button class="btn" type="submit">Email Me the Guide</button>
+          <p class="hint">No spam. Unsubscribe anytime.</p>
+        </form>
+        <div id="thanks" class="card" style="display:none;margin-top:12px;background:#ecfeff;border-color:#99f6e4">
+          <strong>Thank you — check your inbox.</strong>
+          <p class="muted" style="margin:6px 0 0">Your guide is on the way. I’ll send scheduling options for your Buyer Breakthrough Call.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- What’s Inside -->
+    <section class="container" aria-labelledby="inside-title">
+      <div class="grid grid-2">
+        <div>
+          <h3 id="inside-title" style="margin:0 0 8px">What’s Inside the Guide</h3>
+          <p class="muted">A clear, no‑jargon overview to help you move with confidence.</p>
+        </div>
+        <div></div>
+      </div>
+      <div class="grid grid-2" style="margin-top:16px">
+        <div class="feature"><h4>VA eligibility made simple</h4><p class="muted">Who qualifies and how to check it fast.</p></div>
+        <div class="feature"><h4>Costs and credits</h4><p class="muted">What you’ll actually pay—and when sellers can help.</p></div>
+        <div class="feature"><h4>Timeline and steps</h4><p class="muted">From pre‑approval to keys in hand.</p></div>
+        <div class="feature"><h4>Property rules</h4><p class="muted">What homes qualify (and what to avoid).</p></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="container about" aria-labelledby="about-title">
+      <div class="photo" role="img" aria-label="Photo placeholder"></div>
+      <div>
+        <h3 id="about-title">A Veteran‑Focused Approach</h3>
+        <p class="muted">I serve buyers throughout Casa Grande and nearby communities. My role is to advocate for you, simplify the process, and coordinate with VA‑friendly lenders and local pros—so you can use the benefits you earned without the runaround.</p>
+        <ul class="bullets" role="list" style="margin-top:8px">
+          <li><span class="dot" aria-hidden="true"></span> Calm, clear communication</li>
+          <li><span class="dot" aria-hidden="true"></span> Respect for your pace and privacy</li>
+          <li><span class="dot" aria-hidden="true"></span> Fair‑housing‑compliant guidance</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="container" aria-labelledby="faq-title">
+      <h3 id="faq-title">Quick FAQs</h3>
+      <div class="grid grid-2" style="margin-top:12px">
+        <details><summary>Are you the lender?</summary><p class="muted">No. I’m your real estate advocate. If you’d like, I’ll introduce you to experienced, VA‑friendly lenders—and you choose who to work with.</p></details>
+        <details><summary>Do I need money to buy with a VA loan?</summary><p class="muted">There’s no down payment requirement, but you’ll still have closing costs and inspection/appraisal fees. Some sellers help with credits—let’s discuss what’s possible in today’s market.</p></details>
+        <details><summary>How fast can this happen?</summary><p class="muted">With a strong file, many VA purchases close in 30–45 days. Your timeline depends on readiness and the property.</p></details>
+        <details><summary>Can I use this for a condo or townhome?</summary><p class="muted">Yes—if the project is VA‑approved and meets property standards. I’ll help you verify eligibility.</p></details>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="container">
+      <div class="cta" aria-labelledby="cta-title">
+        <div>
+          <h3 id="cta-title" style="margin:0">Ready for your guide?</h3>
+          <p class="muted" style="color:#e6fffb">Enter your email to receive the PDF and details to book a Buyer Breakthrough Call.</p>
+        </div>
+        <form id="bottomForm" class="row" method="post" action="#" novalidate>
+          <input type="email" name="email" placeholder="Your email" required aria-label="Email" />
+          <button class="btn" type="submit" aria-label="Send my guide">Send My Guide</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container" aria-label="Footer">
+    <div style="display:grid;gap:6px">
+      <div>© <span id="year"></span> Crystal McKenna. All rights reserved.</div>
+      <div class="muted">Equal Housing Opportunity. Information deemed reliable but not guaranteed. Subject to change without notice.</div>
+      <div class="muted">Not a lender. Brokerage: Long Realty Partners. Licensed in Arizona.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple success state; replace with your real submit logic (GHL, Google Form, etc.)
+    function onSubmitSim(form){
+      const hp = form.querySelector('[name="_hp"]');
+      if(hp && hp.value){ return; } // spam bot
+      // TODO: POST the data to your endpoint.
+      form.reset();
+      const thanks = document.getElementById('thanks');
+      if(thanks){ thanks.style.display = 'block'; window.scrollTo({top: thanks.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'}); }
+    }
+    document.getElementById('leadForm').addEventListener('submit', function(e){ e.preventDefault(); onSubmitSim(this); });
+    document.getElementById('bottomForm').addEventListener('submit', function(e){ e.preventDefault(); onSubmitSim(this); });
+  </script>
+</body>
+</html>
